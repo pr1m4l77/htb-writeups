@@ -6,3 +6,4 @@ Writeups for Hack The Box machines I've completed.
 |---|---|---|---|
 | [Voleur](./Voleur) | Windows (AD) | Medium | Kerberoasting, deleted-object reanimation, DPAPI, NTDS extraction |
 | [Keeper](./Keeper) | Linux | Easy | RT default creds, credential reuse, CVE-2023-32784 (KeePass memory dump), PuTTY key conversion |
+| [Headless](./Headless) | Linux | Easy | Blind XSS cookie theft, command injection, relative-path sudo exploit |
