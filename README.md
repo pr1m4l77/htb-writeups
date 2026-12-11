@@ -9,3 +9,4 @@ Writeups for Hack The Box machines I've completed.
 | [Cascade](./Cascade) | Windows (AD) | Medium | Anonymous LDAP full dump, custom-attribute password leak, VNC DES password reversal, custom crypto DLL reflection, AD tombstone attribute recovery |
 | [Retro](./Retro) | Windows (AD) | Easy | SMB guest access, RID cycling, shared-account password guessing, pre-created computer account default password, AD CS ESC1, strong certificate mapping bypass, Schannel/LDAP-shell auth |
 | [Jeeves](./Jeeves) | Windows | Medium | Unauthenticated Jenkins Script Console RCE, KeePass cracking, pass-the-hash, NTFS Alternate Data Streams |
+| [Redelegate](./Redelegate) | Windows (AD) | Hard | Anonymous FTP, KeePass cracking, SQL Server SID enumeration (SUSER_SID/SUSER_SNAME), password spraying, ACL abuse (ForceChangePassword, GenericAll), classic Kerberos Constrained Delegation, DCSync, pass-the-hash |
